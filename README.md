@@ -1,6 +1,6 @@
 # PACKETFOX
 
-A passive Wi-Fi/BLE sniffer and wardriving dashboard for the ESP32.
+A passive Wi-Fi/BLE packet sniffer and wardriving dashboard for the ESP32.
 Listen-only: no deauth, no packet injection, no credential capture.
 
 ## Features
